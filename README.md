@@ -2,7 +2,7 @@
 ## about this repository
 This repository is made to experiment on Artificial Intelligent and Machine Learning. It is a part of a portfolio for AI for the Arts (A) -- University of Glasgow.
 
-### There are 4 notebooks in this repository
+### There are 3 portfolio notebooks in this repository
 | Notebook | What it covers |
 |---|---|
 | [criteria1_machine_learning.ipynb](criteria1_machine_learning.ipynb) | **Criterion 1: Understanding of Machine Learning.** The machine learning pipeline, using California housing data and linear regression. |

@@ -1,6 +1,8 @@
 # AI for the Arts and Humanities Portfolio
 ## about this repository
-This repository is made to experiment on Artificial Intelligent and Machine Learning. It is a part of a portfolio for AI for the Arts (A) -- University of Glasgow.
+This repository is made to experiment on Artificial Intelligent and Machine Learning. It is a part of a portfolio for AI for the Arts (A). This portfolio showcases my work in AI for the Arts and Humanities: how machine learning works, the ethical questions AI raises, and how I turn an algorithm into Python code. Its purpose is to show both my practical skills and my critical thinking.
+
+GUID: 2916945
 
 ### There are 3 portfolio notebooks in this repository
 | Notebook | What it covers |
